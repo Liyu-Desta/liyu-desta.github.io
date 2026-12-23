@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liyu Desta | Software engineer, Flutter and testing</title>
+<meta name="description" content="Liyu Desta is a software engineer in Addis Ababa who builds mobile apps in Flutter and tests software before release.">
+<meta property="og:title" content="Liyu Desta, software engineer">
+<meta property="og:description" content="I build apps, then try to break them. See my projects and my CV.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<header class="top wrap">
+  <a class="name" href="#top"><span lang="am">ልዩ ደስታ</span> Liyu Desta</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ========== FIRST SCREEN ========== -->
+  <section class="hero">
+    <div class="wrap hero__in">
+      <h1><span class="selam" lang="am">ሰላም</span> I build apps, then try to break them.</h1>
+      <div class="hero__side">
+        <p class="lead">I’m Liyu, a software engineer in Addis Ababa. I make mobile apps in Flutter, and I test software before it reaches people.</p>
+        <div class="buttons">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn btn--soft" href="Liyu-Desta-CV.pdf" target="_blank">Read my CV</a>
+        </div>
+        <p class="find">Find me on <a href="https://www.linkedin.com/in/liyu-desta-29974b281" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/Liyu-Desta" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </div>
+    <div id="cloth" class="cloth" tabindex="0" role="group" aria-label="Woven tilet. Slide sideways to see every letter.">
+      <canvas id="heroBand" class="band band--hero" role="img" aria-label="A tilet band woven from the name Liyu Desta"></canvas>
+      <div id="letters" class="letters" aria-hidden="true"></div>
+    </div>
+    <form id="weaveForm" class="wrap loom">
+      <p><b>My name, woven as a tilet.</b> Every letter has its own pattern. Type your name to see yours.</p>
+      <span id="reads" class="unseen" aria-live="polite"></span>
+      <label for="yourName">Weave your name</label>
+      <input id="yourName" type="text" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Type your name">
+      <button id="save" class="btn" type="button" hidden>Save my tilet</button>
+    </form>
+  </section>
+
+  <!-- ========== BIG PROJECTS ========== -->
+  <section id="work" class="wrap panels" aria-label="My projects">
+
+    <!-- Project 1 -->
+    <article class="panel panel--indigo">
+      <canvas class="band panel__band" data-weave="PocketFlow" data-palette="indigo" data-dir="up" data-stitch="4" aria-hidden="true"></canvas>
+      <div class="panel__text">
+        <h2>PocketFlow</h2>
+        <p>A money tracker for income, budgets and saving goals. It has no account and no server, so everything stays on your phone.</p>
+        <p>It has 32 automated tests. They caught text running off the screen on narrow phones, which is now fixed.</p>
+        <p class="tools">Flutter, Riverpod, Hive, GitHub Actions</p>
+        <div class="buttons">
+          <a class="btn" href="https://liyu-desta.github.io/PocketFlow-mobile-app/" target="_blank" rel="noopener">Open the app</a>
+          <a class="btn btn--line" href="https://github.com/Liyu-Desta/PocketFlow-mobile-app" target="_blank" rel="noopener">See the code</a>
+        </div>
+      </div>
+      <div class="phones">
+        <img src="images/pocketflow-home.webp" width="366" height="794" alt="PocketFlow home screen with the balance and this month’s spending">
+        <img src="images/pocketflow-analytics.webp" width="366" height="794" alt="PocketFlow analytics screen with a spending chart">
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="panel panel--wine">
+      <canvas class="band panel__band" data-weave="ERLuck" data-palette="wine" data-dir="up" data-stitch="4" aria-hidden="true"></canvas>
+      <div class="panel__text">
+        <h2>ERLuck Clothing</h2>
+        <p>A website for a fashion designer in Addis Ababa, in English and Amharic. Clients design their own dress on a mannequin, add Ethiopian tilet patterns, and send the order on Telegram.</p>
+        <p>The order carries a link that opens the exact design. Nothing is uploaded, because the drawing is packed inside the link.</p>
+        <p class="tools">JavaScript, HTML, CSS, Firebase Hosting</p>
+        <div class="buttons">
+          <a class="btn" href="https://liyu-desta.github.io/erluck-clothing/" target="_blank" rel="noopener">Open the demo</a>
+          <a class="btn btn--line" href="https://github.com/Liyu-Desta/erluck-clothing" target="_blank" rel="noopener">See the code</a>
+        </div>
+      </div>
+      <div class="shop">
+        <img class="shop__wide" src="images/erluck-home.webp" width="1280" height="800" alt="ERLuck Clothing home page" loading="lazy">
+        <img class="shop__phone" src="images/erluck-design-tool.webp" width="563" height="1218" alt="The design tool with a white dress and three tilet bands" loading="lazy">
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="panel panel--green">
+      <canvas class="band panel__band" data-weave="Heritage" data-palette="night" data-dir="up" data-stitch="4" aria-hidden="true"></canvas>
+      <div class="panel__text">
+        <h2>Heritage Short</h2>
+        <p>A Python program that turns one storyboard file into a short film with a narrator, music and subtitles. If I change one shot, it makes only that shot again.</p>
+        <p>I used it to tell a story from my own childhood: the evenings when all the neighbours’ children watched the only TV on our street.</p>
+        <p class="tools">Python, Gemini API, FFmpeg. The pictures, music and voice are made with AI.</p>
+        <div class="buttons">
+          <a class="btn" href="https://github.com/Liyu-Desta/heritage-short" target="_blank" rel="noopener">See the code</a>
+        </div>
+      </div>
+      <video class="film" controls preload="none" playsinline poster="images/film-poster.webp" width="960" height="540" aria-label="The Only TV on Our Street, a short film in Amharic with English subtitles">
+        <source src="video/the-only-tv-on-our-street.mp4" type="video/mp4">
+      </video>
+    </article>
+  </section>
+
+  <!-- ========== SMALL LIST: team projects and internship tasks ========== -->
+  <section class="wrap more">
+    <h2>Team projects and smaller work</h2>
+    <ul class="list">
+      <li><a href="https://github.com/modintel/modintel" target="_blank" rel="noopener">
+        <b>ModIntel</b><span>A web firewall that uses AI to help find attacks. I worked on the testing.</span><em>Final-year group project</em></a></li>
+      <li><a href="https://youtu.be/H3dUY9nDSdI" target="_blank" rel="noopener">
+        <b>SpatialCode</b><span>Turns a sketch of a screen and a short description into website code.</span><em>Hackathon team</em></a></li>
+      <li><a href="https://github.com/Liyu-Desta/volunteer-management-app" target="_blank" rel="noopener">
+        <b>Volunteer app</b><span>A Flutter app that connects volunteers with places that need help.</span><em>Team project</em></a></li>
+      <li><a href="https://github.com/Liyu-Desta/CodeAlpha_Secure_Coding_Review" target="_blank" rel="noopener">
+        <b>Secure code review</b><span>I reviewed a login app and explained 8 security problems and how to fix them.</span><em>Internship task</em></a></li>
+      <li><a href="https://github.com/Liyu-Desta/CodeAlpha_Basic_Network_Sniffer" target="_blank" rel="noopener">
+        <b>Network sniffer</b><span>A Python tool that shows live network traffic, with filters.</span><em>Internship task</em></a></li>
+    </ul>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about">
+    <div class="wrap about__in">
+      <div class="about__story">
+        <h2>A builder who thinks like a tester</h2>
+        <p>I have a BSc in Software Engineering with Distinction from Addis Ababa University (2026). At BINX I do three jobs: I write down what the app should do, I help build it, and I test it before release.</p>
+        <p>My internships took me from mobile apps to intrusion detection, and to programming robots in Russia.</p>
+        <p>I use an AI coding assistant for my own projects, including PocketFlow and ERLuck. I decide what to build, then I check and test the result.</p>
+        <p>I speak Amharic (native), English (professional) and basic Russian. At my church, I help look after the children.</p>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ol class="jobs">
+          <li><b>Product Owner, Flutter Developer and QA Tester</b><span>BINX Technologies, remote</span><time>Nov 2026 to now</time></li>
+          <li><b>AI and Cyber Security Intern</b><span>Information Network Security Administration</span><time>Mar to Jun 2025</time></li>
+          <li><b>Mobile App Developer Intern</b><span>Faris Technology PLC</span><time>Jun to Sep 2024</time></li>
+          <li><b>Industrial Programming Intern</b><span>Alabuga Industrial Zone, Russia</span><time>Dec 2022 to Sep 2023</time></li>
+        </ol>
+        <h3>What I work with</h3>
+        <dl class="skills">
+          <div><dt>Building</dt><dd>Flutter, Dart, Python, REST APIs, Git, Figma</dd></div>
+          <div><dt>Testing and product</dt><dd>User acceptance testing, Postman, bug reports, user stories, Trello</dd></div>
+          <div><dt>Security</dt><dd>Linux, Snort IDS, Scapy</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATES ========== -->
+  <section class="wrap certs">
+    <h2>Certificates</h2>
+    <ul class="certs__grid">
+      <li><a href="certificates/udacity-ai.webp" target="_blank"><img src="certificates/udacity-ai.webp" width="1400" height="1082" loading="lazy" alt="Udacity certificate for Liyu Desta"><b>Artificial Intelligence Fundamentals</b><span>Udacity, 2025</span></a></li>
+      <li><a href="certificates/udemy-jmeter.webp" target="_blank"><img src="certificates/udemy-jmeter.webp" width="1400" height="1041" loading="lazy" alt="Udemy certificate for Liyu Desta"><b>JMeter performance testing</b><span>Udemy, 2025</span></a></li>
+      <li><a href="certificates/tryhackme-advent-of-cyber.webp" target="_blank"><img src="certificates/tryhackme-advent-of-cyber.webp" width="1400" height="851" loading="lazy" alt="TryHackMe certificate for Liyu Desta"><b>Advent of Cyber, 24 challenges</b><span>TryHackMe, 2025</span></a></li>
+      <li><a href="certificates/prodigy-cyber-security.webp" target="_blank"><img src="certificates/prodigy-cyber-security.webp" width="1400" height="991" loading="lazy" alt="Prodigy InfoTech certificate for Liyu Desta Tirago"><b>Cyber security internship</b><span>Prodigy InfoTech, 2024</span></a></li>
+    </ul>
+    <p class="certs__more">Also: Fundamentals of Cyber Security (2023), Fundamentals of Networking (2022) and Packet Tracer (2022) from Cisco Networking Academy, and Industrial Programming and Service (2023) and Russian Language Level A (2023) from Alabuga.</p>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <canvas class="band band--hem" data-weave="Liyu Desta" data-palette="green" data-stitch="6" aria-hidden="true"></canvas>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Need someone to build it, or to test it?</h2>
+      <a class="mail" href="mailto:liyudesta22@gmail.com">liyudesta22@gmail.com</a>
+      <ul class="links">
+        <li><a href="Liyu-Desta-CV.pdf" target="_blank"><b>CV</b><span>One page, PDF</span></a></li>
+        <li><a href="https://www.linkedin.com/in/liyu-desta-29974b281" target="_blank" rel="noopener"><b>LinkedIn</b><span>liyu-desta-29974b281</span></a></li>
+        <li><a href="https://github.com/Liyu-Desta" target="_blank" rel="noopener"><b>GitHub</b><span>Liyu-Desta</span></a></li>
+      </ul>
+      <p class="foot">Addis Ababa, Ethiopia (UTC+3)</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
