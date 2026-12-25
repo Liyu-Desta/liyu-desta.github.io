@@ -175,3 +175,13 @@ section[id] { scroll-margin-top: 24px; }
   html { scroll-behavior: auto; }
   .btn, .links a, .certs__grid img { transition: none; }
 }
+
+/* ---------- chat ---------- */
+:root {
+  --aic-font: "Bricolage Grotesque", "Ethiopic", system-ui, sans-serif;
+  --aic-ink: #14211b;
+  --aic-surface: #ffffff;
+  --aic-border: #d5ddd8;
+  --aic-accent: #0a5a3d;
+  --aic-accent-ink: #ffffff;
+}

@@ -15,6 +15,7 @@ The tilet bands are woven by code from names: every diamond is one letter (`tile
 | The name in a woven band | `data-weave="..."` in `index.html`. The first band: `MY_NAME` in `main.js` |
 | Thread colours | `PALETTES` at the top of `tilet.js` |
 | Page colours | The list at the top of `style.css` |
+| The chat | The `CHAT` part at the end of `index.html`: its questions and its rules. It reads its facts from the page, so new text needs no extra work (`chat.js`) |
 
 **Add a small project:** copy one whole `<li> ... </li>` in the `SMALL LIST` part, paste it below, and change the link and the words.
 
